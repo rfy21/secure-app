@@ -1,0 +1,30 @@
+[
+  {
+    "username": "test",
+    "passwordHash": "$2b$10$WUvtQnWi5qZHQ.AZvT9/z.gydfQ9vjZPyDRYzPmCVAjfXDtxTSWia"
+  },
+  {
+    "username": "newuser",
+    "passwordHash": "$2b$10$34iaAfbaKpBrO2OcZfF.0efHbETRukjIidoPYEwgEyDUtefqJ6ZDi"
+  },
+  {
+    "username": "admin",
+    "passwordHash": "$2b$10$FfsbCkH0iVQ9OGhs.PmgIOi0mcxIaFbIhm7AabGSX7vr5huUU99Qy"
+  },
+  {
+    "username": "admin123",
+    "passwordHash": "$2b$10$kw98kBrfB4nOMnI4BOfQ0OWEsGr6IDlDcImjq/BZQchG99dBnBvlC"
+  },
+  {
+    "username": "admin1234",
+    "passwordHash": "$2b$10$NRG8bL/wmMoX1/K33QqdLOOQvhNhZkA.irtyDWOjtfl7odTXCh72i"
+  },
+  {
+    "username": "TYPqyuzP",
+    "passwordHash": "$2b$10$m5GPelIwbog3bD4Lyrr6Seo8rvBWHF/lAL5w5bW/brvsqeCg7tnGi"
+  },
+  {
+    "username": "SRoodewh",
+    "passwordHash": "$2b$10$S03Fw5gf620PnWHlARZIb.PQTtIcVnpOIkkgODsMa0DbQ5O89/vQ6"
+  }
+]

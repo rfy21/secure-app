@@ -1,0 +1,28 @@
+{"level":"info","message":"Register attempt: console.log(\"LOGIN RESPONSE:\", data);"}
+{"level":"info","message":"Login attempt from ::1"}
+{"level":"info","message":"Login attempt from ::1"}
+{"level":"info","message":"Login attempt from ::1"}
+{"level":"info","message":"Login attempt from ::1"}
+{"level":"info","message":"Login attempt from ::1"}
+{"level":"info","message":"Register attempt: console.log(\"LOGIN RESPONSE:\", data);"}
+{"level":"info","message":"Login attempt from ::1"}
+{"level":"info","message":"Login attempt from ::1"}
+{"level":"info","message":"Login attempt from ::1"}
+{"level":"info","message":"Login attempt from ::1"}
+{"level":"info","message":"Login attempt from ::1"}
+{"level":"warn","message":"❌ Invalid user attempt from IP ::1"}
+{"level":"info","message":"Login attempt from ::1"}
+{"level":"warn","message":"❌ Invalid user attempt from IP ::1"}
+{"level":"info","message":"Login attempt from ::1"}
+{"level":"warn","message":"❌ Invalid user attempt from IP ::1"}
+{"level":"info","message":"Login attempt from ::1"}
+{"level":"warn","message":"❌ Invalid user attempt from IP ::1"}
+{"level":"info","message":"Login attempt from ::1"}
+{"level":"warn","message":"❌ Invalid user attempt from IP ::1"}
+{"level":"info","message":"Login attempt from ::1"}
+{"level":"warn","message":"❌ Invalid user attempt from IP ::1"}
+{"level":"info","message":"Login attempt from ::1"}
+{"level":"warn","message":"❌ Invalid user attempt from IP ::1"}
+{"level":"info","message":"Register attempt: "}
+{"level":"info","message":"Login attempt from ::1"}
+{"level":"warn","message":"❌ Invalid user attempt from IP ::1"}

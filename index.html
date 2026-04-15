@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Secure Login</title>
+</head>
+<body>
+
+<h2>Register</h2>
+<input id="ruser" placeholder="Username">
+<input id="rpass" type="password" placeholder="Password">
+<button onclick="register()">Register</button>
+
+<h2>Login</h2>
+<input id="luser" placeholder="Username">
+<input id="lpass" type="password">
+<button onclick="login()">Login</button>
+
+<p id="msg"></p>
+
+<script>
+let csrfToken = "";
+
+// GET CSRF TOKEN FIRST
+async function getToken() {
+  const res = await fetch("/csrf-token");
+  const data = await res.json();
+  csrfToken = data.csrfToken;
+}
+getToken();
+
+async function register() {
+  const res = await fetch("/register", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "x-api-key": "mysecurekey123",
+      "CSRF-Token": csrfToken
+    },
+    body: JSON.stringify({
+      username: ruser.value,
+      password: rpass.value
+    })
+  });
+
+  const data = await res.json();
+  msg.innerText = data.message;
+}
+
+async function login() {
+  const res = await fetch("/login", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "x-api-key": "mysecurekey123",
+      "CSRF-Token": csrfToken
+    },
+    body: JSON.stringify({
+      username: luser.value,
+      password: lpass.value
+    })
+  });
+
+  const data = await res.json();
+  msg.innerText = data.message;
+}
+</script>
+
+</body>
+</html>

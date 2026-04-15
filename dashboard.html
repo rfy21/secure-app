@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+</head>
+<body>
+
+<h1>Dashboard</h1>
+
+<p id="welcome"></p>
+
+<button onclick="logout()">Logout</button>
+
+<script>
+// Check if user is logged in
+const user = localStorage.getItem("username");
+
+if (!user) {
+  alert("You are not logged in");
+  window.location.href = "login.html";
+} else {
+  document.getElementById("welcome").innerText = "Welcome, " + user;
+}
+
+function logout() {
+  localStorage.removeItem("username");
+  alert("Logged out");
+  window.location.href = "login.html";
+}
+</script>
+
+</body>
+</html>
